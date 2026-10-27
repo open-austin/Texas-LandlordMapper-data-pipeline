@@ -1,5 +1,8 @@
-# landlord-mapper
-repo for organizing landlord mapper project. 
+# Texas LandlordMapper
+
+Data collection and processing for the Texas LandlordMapper project.
+
+Related repositories: [frontend](https://github.com/open-austin/Texas-LandlordMapper-frontend) · [design](https://github.com/open-austin/Texas-LandlordMapper-design).
 
 WIP Front-end visualizing collated data is here: https://ontheseams.shinyapps.io/landlord_mapper_app/
 
