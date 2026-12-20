@@ -2,7 +2,7 @@
 
 Data collection, scraping, and ETL processing for Texas LandlordMapper, a partnership between Greater Austin Tenants Organizers (GATO) and Open Austin.
 
-Related repositories: [backend](https://github.com/open-austin/Texas-LandlordMapper-backend) · [frontend](https://github.com/open-austin/Texas-LandlordMapper-frontend) · [design](https://github.com/open-austin/Texas-LandlordMapper-design).
+Related repositories: [web app](https://github.com/open-austin/Texas-LandlordMapper-app) · [design](https://github.com/open-austin/Texas-LandlordMapper-design).
 
 > **Provisional decoupling branch:** Proposed rename target on GitHub is `Texas-LandlordMapper-data-pipeline`.
 
