@@ -2,13 +2,9 @@
 
 Data collection, scraping, and ETL processing for Texas LandlordMapper, a partnership between Greater Austin Tenants Organizers (GATO) and Open Austin.
 
-Related repository: [web app](https://github.com/open-austin/Texas-LandlordMapper-app).
+Live app: [open-austin.github.io/Texas-LandlordMapper-app](https://open-austin.github.io/Texas-LandlordMapper-app/) · Related repository: [web app](https://github.com/open-austin/Texas-LandlordMapper-app).
 
-> **Provisional decoupling branch:** Proposed rename target on GitHub is `Texas-LandlordMapper-data-pipeline`.
-
-WIP Front-end visualizing collated data is here: https://ontheseams.shinyapps.io/landlord_mapper_app/
-
-Request access to the following GDrive for further project materials: https://drive.google.com/drive/folders/1e2Ahq9sNNQ2K_Q-RuTrdkWzDL6FH_gAa?usp=sharing
+Project materials Google Drive: https://drive.google.com/drive/folders/1e2Ahq9sNNQ2K_Q-RuTrdkWzDL6FH_gAa?usp=sharing
 
 ## Project Workflows
 
